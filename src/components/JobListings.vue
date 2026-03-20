@@ -21,7 +21,7 @@ const state = reactive({
 
 onMounted(async () => {
   try {
-    const response = await axios.get('http://localhost:8000/jobs')
+    const response = await axios.get('/api/jobs')
     state.jobs = response.data
   } catch (error) {
     console.error('Error fetching jobs', error)
@@ -37,7 +37,7 @@ onMounted(async () => {
       <h2 class="text-3xl font-bold text-green-500 mb-6 text-center">Browse Jobs</h2>
 
       <!-- Show loading spinner while loading is true -->
-      <div v-if="state.isLoading" class="text-center text-gray-500 py-6">
+      <div v-if="state.isLoading" class="flex justify-center text-gray-500 py-6">
         <PulseLoader />
       </div>
 
