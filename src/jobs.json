@@ -1,7 +1,7 @@
 {
   "jobs": [
     {
-      "id": 1,
+      "id": "1",
       "title": "Senior Vue Developer",
       "type": "Full-Time",
       "description": "We are seeking a talented Front-End Developer to join our team in Boston, MA. The ideal candidate will have strong skills in HTML, CSS, and JavaScript, with experience working with modern JavaScript frameworks such as Vue or Angular.",
@@ -15,7 +15,7 @@
       }
     },
     {
-      "id": 2,
+      "id": "2",
       "title": "Front-End Engineer (Vue)",
       "type": "Full-Time",
       "description": "Join our team as a Front-End Developer in sunny Miami, FL. We are looking for a motivated individual with a passion for crafting beautiful and responsive web applications. Experience with UI/UX design principles and a strong attention to detail are highly desirable.",
@@ -29,7 +29,7 @@
       }
     },
     {
-      "id": 3,
+      "id": "3",
       "title": "Vue.js Developer",
       "type": "Full-Time",
       "description": "Are you passionate about front-end development? Join our team in vibrant Brooklyn, NY, and work on exciting projects that make a difference. We offer competitive compensation and a collaborative work environment where your ideas are valued.",
@@ -43,7 +43,7 @@
       }
     },
     {
-      "id": 4,
+      "id": "4",
       "title": "Vue Front-End Developer",
       "type": "Part-Time",
       "description": "Join our team as a Part-Time Front-End Developer in beautiful Pheonix, AZ. We are looking for a self-motivated individual with a passion for creating engaging user experiences. This position offers flexible hours and the opportunity to work remotely.",
@@ -57,7 +57,7 @@
       }
     },
     {
-      "id": 5,
+      "id": "5",
       "title": "Full Stack Vue Developer",
       "type": "Full-Time",
       "description": "Exciting opportunity for a Full-Time Front-End Developer in bustling Atlanta, GA. We are seeking a talented individual with a passion for building elegant and scalable web applications. Join our team and make an impact!",
@@ -71,7 +71,7 @@
       }
     },
     {
-      "id": 6,
+      "id": "6",
       "title": "Vue Native Developer",
       "type": "Full-Time",
       "description": "Join our team as a Front-End Developer in beautiful Portland, OR. We are looking for a skilled and enthusiastic individual to help us create innovative web solutions. Competitive salary and great benefits package available.",
@@ -83,6 +83,371 @@
         "contactEmail": "contact@ipsumlorem.com",
         "contactPhone": "555-555-5555"
       }
+    },
+    {
+      "id": "081c",
+      "type": "Remote",
+      "title": "test den",
+      "description": "ipsum doolor",
+      "salary": "$60K - $70K",
+      "location": "poltava",
+      "company": {
+        "name": "cool company",
+        "description": "company desc",
+        "contactEmail": "test@test.com",
+        "contactPhone": "9494949494"
+      }
+    },
+    {
+      "id": "9d64",
+      "type": "Internship",
+      "title": "scms cms ",
+      "description": "m md md v",
+      "salary": "Over $200K",
+      "location": "tst",
+      "company": {
+        "name": "teststtsh",
+        "description": "description",
+        "contactEmail": "test@test.com",
+        "contactPhone": "48905050"
+      }
+    },
+    {
+      "id": "65d7",
+      "type": "Full-Time",
+      "title": "dbbd",
+      "description": "hbhdvbh",
+      "salary": "$70K - $80K",
+      "location": " dcddcd",
+      "company": {
+        "name": "dccd",
+        "description": "dcdc",
+        "contactEmail": "dcdcc@tet.com",
+        "contactPhone": "ddvvdv"
+      }
+    },
+    {
+      "id": "5421",
+      "type": "Remote",
+      "title": "fnjfb",
+      "description": "bjbdjbv",
+      "salary": "$80K - $90K",
+      "location": "dccdcdc",
+      "company": {
+        "name": "test",
+        "description": "ddvcvgvgv",
+        "contactEmail": "te@t.com",
+        "contactPhone": "dcdcdc"
+      }
+    },
+    {
+      "id": "7dc4",
+      "type": "Remote",
+      "title": "dcdc",
+      "description": "djbdhb",
+      "salary": "$70K - $80K",
+      "location": "testt",
+      "company": {
+        "name": "dcdc",
+        "description": "dcdc",
+        "contactEmail": "dc@teet.com",
+        "contactPhone": "dbvjv"
+      }
+    },
+    {
+      "id": "c5ad",
+      "type": "Part-Time",
+      "title": "test",
+      "description": "ttdtct",
+      "salary": "$50K - $60K",
+      "location": "test",
+      "company": {
+        "name": "tetstdg",
+        "description": "tstttt",
+        "contactEmail": "te@tes.com",
+        "contactPhone": "93939393939339"
+      }
+    },
+    {
+      "id": "6f85",
+      "type": "Full-Time",
+      "title": "jfvjfbvb",
+      "description": "jbdjbvjb",
+      "salary": "$80K - $90K",
+      "location": "dcddcd",
+      "company": {
+        "name": "dc",
+        "description": "dc",
+        "contactEmail": "te@te.com",
+        "contactPhone": "2323232323223232323"
+      }
+    },
+    {
+      "id": "1dd6",
+      "type": "Part-Time",
+      "title": "c c c",
+      "description": "cc. c",
+      "salary": "$60K - $70K",
+      "location": "c c ",
+      "company": {
+        "name": "testttt",
+        "description": "jdhvjdbvjbd",
+        "contactEmail": "te@te.com",
+        "contactPhone": "33333333333333"
+      }
+    },
+    {
+      "id": "ea42",
+      "type": "Remote",
+      "title": "Test",
+      "description": "tetsttwt",
+      "salary": "$60K - $70K",
+      "location": "test",
+      "company": {
+        "name": "name",
+        "description": "jfnvjfbv",
+        "contactEmail": "test.te@h.com",
+        "contactPhone": "tet"
+      }
+    },
+    {
+      "id": "49c3",
+      "type": "Remote",
+      "title": "",
+      "description": "",
+      "salary": "",
+      "location": "",
+      "company": {
+        "name": "",
+        "description": "",
+        "contactEmail": "",
+        "contactPhone": ""
+      }
+    },
+    {
+      "id": "05e8",
+      "type": "Full-Time",
+      "title": "name12",
+      "description": "ttsttststs",
+      "salary": "",
+      "location": "",
+      "company": {
+        "name": "",
+        "description": "",
+        "contactEmail": "",
+        "contactPhone": ""
+      }
+    },
+    {
+      "id": "7150",
+      "type": "Remote",
+      "title": "Brenden Haynes",
+      "description": "Consectetur volupta",
+      "salary": "$80K - $90K",
+      "location": "Fugiat ex rerum ame",
+      "company": {
+        "name": "Odonnell and Dominguez Inc",
+        "description": "In ex ut eu amet re",
+        "contactEmail": "dekub@mailinator.com",
+        "contactPhone": "+1 (564) 395-6505"
+      }
+    },
+    {
+      "id": "b9c0",
+      "type": "Remote",
+      "title": "Madeline Mosley",
+      "description": "Enim dolorem quo inv",
+      "salary": "$150K - $175K",
+      "location": "Qui quia illo et neq",
+      "company": {
+        "name": "Dunlap and Cash Co",
+        "description": "Voluptatem Facere u",
+        "contactEmail": "tacybyfyjo@mailinator.com",
+        "contactPhone": "+1 (355) 226-2078"
+      }
+    },
+    {
+      "id": "67f7",
+      "type": "Internship",
+      "title": "Nora Fitzgerald",
+      "description": "Voluptatem Ut corpo",
+      "salary": "$80K - $90K",
+      "location": "Nostrud rerum dolori",
+      "company": {
+        "name": "English Pace Plc",
+        "description": "Aut occaecat optio ",
+        "contactEmail": "pifibeqyze@mailinator.com",
+        "contactPhone": "+1 (635) 315-8147"
+      }
+    },
+    {
+      "id": "03f6",
+      "type": "Internship",
+      "title": "Bruce Daniel",
+      "description": "Maiores ut aliquam p",
+      "salary": "$70K - $80K",
+      "location": "Porro qui dolores es",
+      "company": {
+        "name": "Monroe Patton Co",
+        "description": "Facere dolor consequ",
+        "contactEmail": "lidina@mailinator.com",
+        "contactPhone": "+1 (938) 851-4777"
+      }
+    },
+    {
+      "id": "6c90",
+      "type": "Internship",
+      "title": "Claire Dotson",
+      "description": "Ipsum libero nihil m",
+      "salary": "$125K - $150K",
+      "location": "Nobis fuga Quis sim",
+      "company": {
+        "name": "Meyer Dejesus Plc",
+        "description": "Qui exercitation qui",
+        "contactEmail": "viwyq@mailinator.com",
+        "contactPhone": "+1 (703) 924-9289"
+      }
+    },
+    {
+      "id": "cb2a",
+      "type": "Full-Time",
+      "title": "Christine Flores",
+      "description": "Laborum qui velit re",
+      "salary": "$150K - $175K",
+      "location": "Sed ipsam nulla haru",
+      "company": {
+        "name": "Ingram Wolfe Traders",
+        "description": "Officiis consectetur",
+        "contactEmail": "cupypiko@mailinator.com",
+        "contactPhone": "+1 (309) 983-7205"
+      }
+    },
+    {
+      "id": "8feb",
+      "type": "Remote",
+      "title": "Athena Nguyen",
+      "description": "Minima voluptatem at",
+      "salary": "$70K - $80K",
+      "location": "Eu dolor labore et a",
+      "company": {
+        "name": "Kaufman Mcdowell Traders",
+        "description": "Esse eum sed fugit",
+        "contactEmail": "bana@mailinator.com",
+        "contactPhone": "+1 (532) 866-9808"
+      }
+    },
+    {
+      "id": "25a4",
+      "type": "Internship",
+      "title": "Macey Lambert",
+      "description": "Dolor fugiat velit ",
+      "salary": "$80K - $90K",
+      "location": "Alias doloremque ven",
+      "company": {
+        "name": "Wheeler and Bray LLC",
+        "description": "Dolor lorem commodi ",
+        "contactEmail": "rewymux@mailinator.com",
+        "contactPhone": "+1 (111) 138-2442"
+      }
+    },
+    {
+      "id": "9e67",
+      "type": "Internship",
+      "title": "Morgan Brooks",
+      "description": "Vero est facere aut",
+      "salary": "$150K - $175K",
+      "location": "Et nostrud magna qui",
+      "company": {
+        "name": "England Adams Associates",
+        "description": "Tenetur repudiandae ",
+        "contactEmail": "kagyr@mailinator.com",
+        "contactPhone": "+1 (633) 179-2603"
+      }
+    },
+    {
+      "id": "1f02",
+      "type": "Internship",
+      "title": "Belle Gibson",
+      "description": "Deserunt tempor natu",
+      "salary": "$150K - $175K",
+      "location": "Praesentium nostrud ",
+      "company": {
+        "name": "Joyce and Koch LLC",
+        "description": "Magni id qui dolorib",
+        "contactEmail": "liwa@mailinator.com",
+        "contactPhone": "+1 (382) 445-9603"
+      }
+    },
+    {
+      "id": "a9ad",
+      "type": "Remote",
+      "title": "Neve Jacobson",
+      "description": "Nihil elit debitis ",
+      "salary": "Over $200K",
+      "location": "Suscipit obcaecati n",
+      "company": {
+        "name": "Hartman Summers Inc",
+        "description": "In a et id eveniet ",
+        "contactEmail": "jerun@mailinator.com",
+        "contactPhone": "+1 (657) 986-3986"
+      }
+    },
+    {
+      "id": "62aa",
+      "type": "Part-Time",
+      "title": "Joseph Snow",
+      "description": "Et id voluptas vita",
+      "salary": "$50K - $60K",
+      "location": "Vitae totam exceptur",
+      "company": {
+        "name": "Ewing Hyde Plc",
+        "description": "Architecto ea quis i",
+        "contactEmail": "kiwiwaq@mailinator.com",
+        "contactPhone": "+1 (529) 212-7392"
+      }
+    },
+    {
+      "id": "ae34",
+      "type": "Part-Time",
+      "title": "Keelie Carlson",
+      "description": "Pariatur Eius atque",
+      "salary": "$150K - $175K",
+      "location": "Porro non laboris re",
+      "company": {
+        "name": "Collier and Miles Inc",
+        "description": "Sed dolor deserunt r",
+        "contactEmail": "qokyfojyfo@mailinator.com",
+        "contactPhone": "+1 (152) 459-1307"
+      }
+    },
+    {
+      "id": "1a77",
+      "type": "Full-Time",
+      "title": "Dale King",
+      "description": "Eum quis quia ad lor",
+      "salary": "$50K - $60K",
+      "location": "Explicabo Nostrud r",
+      "company": {
+        "name": "Velez Joyner Associates",
+        "description": "Qui occaecat reprehe",
+        "contactEmail": "julybaguf@mailinator.com",
+        "contactPhone": "+1 (319) 454-9728"
+      }
+    },
+    {
+      "id": "4abf",
+      "type": "Remote",
+      "title": "Joel Mclaughlin",
+      "description": "At voluptatibus modi",
+      "salary": "$60K - $70K",
+      "location": "Necessitatibus enim ",
+      "company": {
+        "name": "Browning Gallegos Plc",
+        "description": "Consectetur volupta",
+        "contactEmail": "kekoz@mailinator.com",
+        "contactPhone": "+1 (626) 611-6797"
+      }
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
