@@ -1,6 +1,6 @@
 <script setup>
+import { reactive } from 'vue'
 import router from '@/router'
-import { onMounted, reactive } from 'vue'
 import axios from 'axios'
 
 const form = reactive({

@@ -16,6 +16,9 @@ export default defineConfig({
         rewrite: (path) => path.replace(/^\/api/, ''),
       },
     },
+    watch: {
+      ignored: ['**/data/**'],
+    },
   },
   resolve: {
     alias: {
