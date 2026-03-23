@@ -83,20 +83,6 @@
         "contactEmail": "contact@ipsumlorem.com",
         "contactPhone": "555-555-5555"
       }
-    },
-    {
-      "id": "7417",
-      "type": "Full-Time",
-      "title": "Jerry Holloway",
-      "description": "Quis nesciunt ad fu",
-      "salary": "$70K - $80K",
-      "location": "Provident esse vel",
-      "company": {
-        "name": "Pugh and Perkins Associates",
-        "description": "Aut dolor voluptas s",
-        "contactEmail": "norigy@mailinator.com",
-        "contactPhone": "+1 (643) 188-9929"
-      }
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
