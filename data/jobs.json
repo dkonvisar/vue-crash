@@ -83,48 +83,6 @@
         "contactEmail": "contact@ipsumlorem.com",
         "contactPhone": "555-555-5555"
       }
-    },
-    {
-      "id": "f737",
-      "type": "Part-Time",
-      "title": "Zahir Tucker",
-      "description": "Quaerat minim vel ip",
-      "salary": "$100K - $125K",
-      "location": "Eos nostrud quis eve",
-      "company": {
-        "name": "King Parrish Trading",
-        "description": "Hic veniam in place",
-        "contactEmail": "geneduni@mailinator.com",
-        "contactPhone": "+1 (433) 933-3343"
-      }
-    },
-    {
-      "id": "7d03",
-      "type": "Internship",
-      "title": "Kirk Calhoun",
-      "description": "Autem quia perferend",
-      "salary": "$50K - $60K",
-      "location": "Voluptatibus debitis",
-      "company": {
-        "name": "Snow and Sutton Associates",
-        "description": "Alias placeat et eo",
-        "contactEmail": "hysaryr@mailinator.com",
-        "contactPhone": "+1 (258) 205-4722"
-      }
-    },
-    {
-      "id": "6c97",
-      "type": "Remote",
-      "title": "Moana Joyner",
-      "description": "Velit est quibusdam",
-      "salary": "$175K - $200K",
-      "location": "Et nihil placeat ei",
-      "company": {
-        "name": "Bass and James Inc",
-        "description": "Facere ab dolor sint",
-        "contactEmail": "zupijetaru@mailinator.com",
-        "contactPhone": "+1 (729) 348-4477"
-      }
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

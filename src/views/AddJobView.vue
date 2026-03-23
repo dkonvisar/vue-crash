@@ -1,8 +1,11 @@
 <script setup>
-import router from '@/router'
 import { reactive } from 'vue'
 import { useToast } from 'vue-toastification'
+import { useRouter } from 'vue-router'
 import axios from 'axios'
+
+const router = useRouter()
+const toast = useToast()
 
 const form = reactive({
   type: 'Full-Time',
@@ -17,8 +20,6 @@ const form = reactive({
     contactPhone: '',
   },
 })
-
-const toast = useToast()
 
 const handleSubmit = async () => {
   const newJob = {
