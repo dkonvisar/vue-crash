@@ -1,6 +1,7 @@
 <script setup>
-import { reactive } from 'vue'
 import router from '@/router'
+import { reactive } from 'vue'
+import { useToast } from 'vue-toastification'
 import axios from 'axios'
 
 const form = reactive({
@@ -17,6 +18,8 @@ const form = reactive({
   },
 })
 
+const toast = useToast()
+
 const handleSubmit = async () => {
   const newJob = {
     ...form,
@@ -24,11 +27,11 @@ const handleSubmit = async () => {
 
   try {
     const response = await axios.post('/api/jobs', newJob)
+    toast.success('Job added successfully!')
     router.push(`/jobs/${response.data.id}`)
-    // @to-do show toast
   } catch (error) {
     console.error('Error fetching jobs', error)
-    // @to-do show toast
+    toast.error('Job was not added')
   }
 }
 </script>
